@@ -1,6 +1,11 @@
 # My Solana Project
 
-Day 1 wallet setup for Solana devnet.
+Simple Solana devnet wallet playground.
+
+## Prerequisites
+
+- Node.js 20+
+- npm
 
 ## What it does
 
@@ -27,6 +32,13 @@ To check a funded address after using the faucet:
 node create-wallet.mjs YOUR_FUNDED_ADDRESS
 ```
 
+To refresh dependencies:
+
+```bash
+npm update
+npm audit --omit=dev
+```
+
 ## Faucet flow
 
 1. Run `npm start` to generate a wallet address.
@@ -42,4 +54,4 @@ For the persistent wallet script, run `npm run wallet` once to create and save t
 - Devnet SOL has no monetary value.
 - The generated keypair only exists in memory for this demo.
 - `wallet.json` contains a private key and is ignored by git for safety.
-- If you want a shareable project link, this folder must be pushed to GitHub or another remote host first.
+- Generated run artifacts are ignored by git for a cleaner working tree.

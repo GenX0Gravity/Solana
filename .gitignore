@@ -2,3 +2,5 @@ node_modules/
 .env
 .DS_Store
 wallet.json
+persistent-wallet-runs.html
+persistent-wallet-runs.txt
